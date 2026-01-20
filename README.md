@@ -62,34 +62,34 @@ Open the browser at: http://127.0.0.1:8000/
 ## Screenshots
 1. Login 
 
-![Login page](.\Screenshots\Login.png)
+![Login page](Screenshots/Login.png)
 
 2. Register
 
-![Register page](Screenshots\Register.png)
+![Register page](Screenshots/Register.png)
 
 3. Task List
 
-![Task list page](Screenshots\TaskList.png)
+![Task list page](Screenshots/TaskList.png)
 
 4. Create Task
 
-![Create task page](Screenshots\CreateTask.png)
+![Create task page](Screenshots/CreateTask.png)
 
 5. Edit Task
-![Edite task page](Screenshots\EditTask.png)
+![Edite task page](Screenshots/EditTask.png)
 
 6. Delete task
 
-![Delete task page](Screenshots\DeleteTask.png)
+![Delete task page](Screenshots/DeleteTask.png)
 
 7. Search task
 
-![Search task ](Screenshots\SearchTask.png)
+![Search task ](Screenshots/SearchTask.png)
 
 8. Complete task
 
-![Complete task ](Screenshots\CompleteTask.png)
+![Complete task ](Screenshots/CompleteTask.png)
 
 
 ## What I learned
