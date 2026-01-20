@@ -70,7 +70,7 @@ Open the browser at: http://127.0.0.1:8000/
 
 3. Task List
 
-![Task list page](Screenshots/TaskList.png)
+![Tasks list page](Screenshots/TasksList.png)
 
 4. Create Task
 
