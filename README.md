@@ -62,7 +62,7 @@ Open the browser at: http://127.0.0.1:8000/
 ## Screenshots
 1. Login 
 
-![Login page](Screenshots\Login.png)
+![Login page](.\Screenshots\Login.png)
 
 2. Register
 
